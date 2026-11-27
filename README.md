@@ -23,21 +23,21 @@
 **Стек:** `PyTorch` `YOLOv8n` `ResNet-18` `OpenCV`
 * Разработал классификатор (ResNet-18) и детектор (YOLOv8n) знаков, настроил трекинг в реальном времени.
 * 🏆 **Результат:** 1 место на всероссийской конференции «Липановские чтения-2026». Accuracy = 99.4% (топ современных решений).
-* 🔗 [https://github.com/Artyom-Dmitriev/TsrApp/tree/main](#)
+* 🔗 [Ссылка на репозиторий](https://github.com/Artyom-Dmitriev/TsrApp/tree/main)
 
 #### 🎯 Модуль рекомендаций с управляемым exploration *(МТС 2026)*
 **Стек:** `Python` `Bandits` `OPE` `Simulation`
 * Разработал бандитский слой (epsilon-greedy, LinUCB, Thompson Sampling).
 * Реализовал OPE (офлайн-оценку политик по логам с propensity) и Cold-Item Booster для раскрутки новинок.
 * 🏆 **Результат:** Проект высоко оценен командой МТС и рекомендован к внедрению в платформу.
-* 🔗 [https://github.com/ElecSir/ExploreKit](#)
+* 🔗 [Ссылка на репозиторий](https://github.com/ElecSir/ExploreKit)
 
 #### 🤖 AI-агент для планирования путешествий *(Ostrovok Hackathon 2026)*
 **Стек:** `Python` `RAG` `PostgreSQL` `pgvector` `LLM API`
 * Реализовал RAG-систему: парсинг Markdown, чанкинг, индексация в PostgreSQL.
 * Настроил полнотекстовый и гибридный поиск, интегрировал LLM API с обработкой ошибок и fallback на правила.
 * 🏆 **Результат:** Recall@5 = 0.83, значительное сокращение времени подбора путешествия.
-* 🔗 [[Ссылка на репозиторий](https://github.com/ElecSir/TripPilot)](#)
+* 🔗 [Ссылка на репозиторий](https://github.com/ElecSir/TripPilot)
 
 #### 🏡 Предсказание аренды жилья *(Kaggle Competition 2026)*
 **Стек:** `XGBoost` `LightGBM` `CatBoost` `Stacking` `TF-IDF`
