@@ -1,4 +1,4 @@
-# 👋 Привет! Я Сергей Стерхов, Data Scientist
+# Привет! Я Сергей Стерхов, Data Scientist
 
 📍 Ижевск | 📧 [sterkhovsergey511@gmail.com](mailto:sterkhovsergey511@gmail.com) | ✈️ [@Sergey_chesc](https://t.me/Sergey_chesc) | 💻 [GitHub](https://github.com/ElecSir)
 
